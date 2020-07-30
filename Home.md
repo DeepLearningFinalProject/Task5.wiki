@@ -1,5 +1,5 @@
 # Task 5 
-**Apply  Autoencoder  on  the Cifar_10 dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data**
+## **Apply  Autoencoder  on  the Cifar_10 dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data**
 
 **a.Repeat the same thing with PCA (apply PCA on the dataset and then pass the result to CNN or LSTM or three layers model)**
 
@@ -12,7 +12,8 @@ The CIFAR-10 dataset consists of 60000 32x32 color images in 10 classes, with 60
 3)	Autoencoders are learned automatically from data examples.
 
 To build an autoencoder, we need three things: an encoding function, a decoding function, and a distance function.
-**Approach:**
+
+## **Approach:**
 
 •	First, I have defined encoding_dim  and input_dim and found out encoded and decoded values, which represents encoded representation of the input and decoded is the loss reconstruction of the input.Then I mapped an input to its encoded representation and reconstruction
 
@@ -31,44 +32,54 @@ To build an autoencoder, we need three things: an encoding function, a decoding 
 
 •	Applied PCA which tries to preserve the essential parts that have more variation of the data and remove the non-essential parts with fewer variation again created a sequential model and evaluated the performance
 
-Code:
- 
+## **Code:**
+##  
 ![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/1.PNG)
  
  
-![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/1.PNG)
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/2.PNG)
  
-![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/1.PNG)
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/3.PNG)
  
-![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/1.PNG)
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/4.PNG)
  
-![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/1.PNG)
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/5.PNG)
  
-![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/1.PNG)
-
-
- 
- 
-   
- 
- 
-Output:
-Original Image:
- 
-
-Reconstructed Image:
- 
-
-Model Accuracy Plot:
- 
-Model Loss graph:
-
-
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/6.PNG)
 
  
-Accuracy for AutoEncoding + CNN: 18.51%
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/7.PNG)
  
-Accuracy for PCA + CNN: 19.50%
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/8.PNG)
+  
  
-Result: Accuracy for AutoEncoding + CNN: 18.51% 
- Accuracy for PCA + CNN: 19.50%
+## **Output:**
+
+**Original Image:**
+
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/o1.PNG)
+ 
+**Reconstructed Image:**
+
+ ![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/02.PNG)
+
+**Model Accuracy Plot:**
+
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/o3.PNG)
+ 
+**Model Loss graph:**
+
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/o4.PNG)
+
+
+**Accuracy for AutoEncoding + CNN: 18.51%**
+
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/o5.PNG)
+ 
+**Accuracy for PCA + CNN: 19.50%**
+
+![](https://github.com/DeepLearningFinalProject/Task5/blob/master/Screenshots_P2/o6.PNG) 
+
+## **Result: Accuracy for AutoEncoding + CNN: 18.51%**
+
+##         **Accuracy for PCA + CNN: 19.50%**
